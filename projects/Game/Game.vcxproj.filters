@@ -140,6 +140,9 @@
     <CopyFileToFolders Include="..\resource\PixelTest2.hlsl">
       <Filter>リソース ファイル</Filter>
     </CopyFileToFolders>
+    <CopyFileToFolders Include="..\resource\PixelTest2x2.hlsl">
+      <Filter>リソース ファイル</Filter>
+    </CopyFileToFolders>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="リソース ファイル">
