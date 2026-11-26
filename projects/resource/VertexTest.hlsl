@@ -68,7 +68,7 @@ PSInput VS(VSInput vin)
 
     Out.pos = p;
     
-    float c = worldPos.y * 0.2 + 0.5;
+    float c = worldPos.y * 0.1 + 0.2;
     Out.color = baseColor * float4(c, c, c, myData.y);
 
     return Out;

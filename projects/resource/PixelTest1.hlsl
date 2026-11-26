@@ -77,7 +77,7 @@ float4 PS(PSInput In) : SV_Target0
     
     // ライトループ
     float4 diffAccum = ambientColor; // 環境光
-    float L = max(0, dot(N, -directionW)) * 0.3;
+    float L = max(0, dot(N, -directionW)) * 0.8;
     
     diffAccum += directionalColor * L;
     
